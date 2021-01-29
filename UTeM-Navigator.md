@@ -67,4 +67,4 @@ Project Code:
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/CP2.png)
 
 # F. PROJECT PRESENTATION
-https://youtu.be/j6kqSdd9Fjs
+![](https://youtu.be/j6kqSdd9Fjs)
