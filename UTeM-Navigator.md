@@ -29,12 +29,24 @@ Project name: UTeM Navigator
 ### Responsibility Assignment Matrices(RAM):
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/RAM.png)
 
+### Project Planning Summary:
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/planning%20summary.png)
+
 ### C. IMPLEMENTING THE PROJECT PLAN
 Deliverables:
 
+What the system has achieved by the end of project:
+1. The system can detect and function in every conditions of weather
+2. The system successfully give the instruction to the chosen destination
+3. The system can be used all around the UTeM without being error.
+
 Tasks and Estimated Costs
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/task%20and%20cost.png)
 
 Milestone Chart
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/m1.png)
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/M2.png)
+
 # D. EXECUTING THE PROJECT
 ### Project Design and coding
 Project Code:
