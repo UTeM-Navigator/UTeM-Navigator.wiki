@@ -28,3 +28,21 @@ This phase is begin after the approval of project plans and the allocation of ne
 Finalizes all project activity of bot project activities completed across all phases of the project to formally close bot project and completed transfer.
 
 ### Gantt Chart
+
+### Risk Identification Chart
+
+### Responsibility Assignment Matrices(RAM):
+
+### C. IMPLEMENTING THE PROJECT PLAN
+Deliverables:
+
+Tasks and Estimated Costs
+
+Milestone Chart
+# D. EXECUTING THE PROJECT
+Project Design and coding
+Project Result
+
+# E. COMPLETING THE PROJECT
+
+# F. PROJECT PRESENTATION
