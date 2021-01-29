@@ -41,18 +41,29 @@ What the system has achieved by the end of project:
 3. The system can be used all around the UTeM without being error.
 
 Tasks and Estimated Costs
+
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/task%20and%20cost.png)
 
 Milestone Chart
+
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/m1.png)
+
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/M2.png)
 
 # D. EXECUTING THE PROJECT
 ### Project Design and coding
 Project Code:
+
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/code.png)
+
 ### Project Result
+
 ![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/output.png)
+
 # E. COMPLETING THE PROJECT
+
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/CP1.png)
+
+![](https://github.com/UTeM-Navigator/UTeM-Navigator/blob/main/wiki_Image/CP2.png)
 
 # F. PROJECT PRESENTATION
